@@ -1,0 +1,28 @@
+# Ambiente virtual
+myenv/
+venv/
+env/
+pyrightconfig.json
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.vscode
+
+# Arquivo .env com variáveis sensíveis
+.env
+
+# Arquivos de log
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+
+# Diretórios de build e pacotes
+dist/
+build/
+*.egg-info/
